@@ -1,1 +1,0 @@
-WP-CLI project maintained by [Daniel Bachhuber](https://danielbachhuber.com/). WP-CLI initial code by [Andreas Creten](https://github.com/andreascreten) and [Cristi Burcă](https://github.com/scribu).
