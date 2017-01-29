@@ -38,7 +38,7 @@ Quick links: [myCRED_Query_Log](http://codex.mycred.me/classes/mycred_query_log/
 <br>&nbsp;&nbsp;&nbsp;&nbsp;Return entries with a specific amount passed as a integer or float, or a range using an associative array. Required keys are: start (range start), end (range end) or if you want to make a comparison: num (the amount to compare to) and compare (`=`, `LIKE`, `NOT LIKE` etc.).
 
 `[--s=<s>]`
-<br>&nbsp;&nbsp;&nbsp;&nbsp;Return results with this search string. If the user_id is not used here, only the `ref`, `ref_id`and entry columns are searched.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Return results with this search string. If the user_id is not used here, only the `ref`, `ref_id` and entry columns are searched.
 
 `[--orderby=<orderby>]`
 <br>&nbsp;&nbsp;&nbsp;&nbsp;Oder the results by a given column. Available columns are:
