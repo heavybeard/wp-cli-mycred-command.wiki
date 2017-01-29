@@ -1,1 +1,1 @@
-Project maintained by Daniel Bachhuber. Initial code by Andreas Creten and Cristi Burcă.
+WP-CLI project maintained by [Daniel Bachhuber](https://danielbachhuber.com/). WP-CLI initial code by [Andreas Creten](https://github.com/andreascreten) and [Cristi Burcă](https://github.com/scribu).
