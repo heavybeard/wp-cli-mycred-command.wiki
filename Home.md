@@ -17,4 +17,4 @@ Success: myCRED log exported here /var/www/wp/wp-content/uploads/mycred/filename
 ## SUBCOMMANDS
 | Name | Description |
 | --- | --- |
-| [export](exportlink) | Create a csv file with points log |
+| [export](export) | Create a csv file with points log |
